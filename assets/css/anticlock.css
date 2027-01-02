@@ -1,0 +1,82 @@
+.clock-container {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    gap: 20px;
+    background-color: transparent;
+    color: white;
+    width: 120%;
+    max-width: 900px;
+}
+@media only screen and (max-width: 768px){
+    .clock-container{ width: 100%;}
+}
+
+.clock {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+}
+
+.clock circle[stroke] {
+    stroke: white;
+    fill: transparent;
+}
+
+.clock line[stroke] {
+    stroke: white;
+}
+
+.clock .number {
+    font-family: serif;
+    font-size: calc(min(3vw, 20px));
+    font-weight: bold;
+    fill: white;
+}
+
+.clock .number[data-script="hebrew"] {
+    font-family: 'Bona Nova', serif;
+    font-weight: 700;
+}
+
+.clock .number[data-script="eastern-arabic"] {
+    font-family: 'Amiri', serif;
+    font-weight: 700;
+}
+.clock .number[data-script="samaritan"] {
+    font-size: 10px;
+}
+
+.clock-container #script-select {
+    padding: 8px;
+    font-size: max(14px, 1vw);
+    border-radius: 4px;
+    min-width: max-content;
+    width: auto;
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+.clock-container #script-select:focus {
+    outline-color: white;
+}
+
+.clock .second-hand {
+    stroke: #00dca6;
+}
+
+.clock .hand {
+    stroke: white;
+    fill: none;
+}
+
+.clock .center-dot {
+    stroke: #000000;
+}
+.clock-container #script-select option {
+    background-color: #101010;  
+    color: white;
+  }
