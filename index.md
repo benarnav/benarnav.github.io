@@ -26,7 +26,7 @@ He thinks a lot about time, and how much of the way we feel it is inherited. Aft
 
 [Separating signal from noise in coding evaluations](https://openai.com/index/separating-signal-from-noise-coding-evaluations/) *OpenAI, 2026*
 
-[The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](https://arxiv.org/abs/2605.29178) *AI4GOOD Workshop @ ICML 2026, Oral Presentation*. *AIWILD Workshop @ ICML 2026, Spotlight*
+[The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](https://arxiv.org/abs/2605.29178) *AI4GOOD Workshop @ ICML 2026, Oral Presentation*. *AIWILD Workshop @ ICML 2026, Spotlight*. *In Proceedings of the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)*
 
 [Ensemble Monitoring for AI Control: Diverse Signals Outweigh More Compute](https://arxiv.org/abs/2605.15377)
 
